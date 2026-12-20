@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "Overview",
+    "slug": "01-overview",
+    "body": "Zola Site",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Install",
+    "slug": "02-install",
+    "body": "Clone the repo and run the entry point once; there are no runtime dependencies.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Quick start",
+    "slug": "03-quick-start",
+    "body": "Run zola-site with no arguments to see the built-in help and defaults.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 4,
+    "title": "Configuration",
+    "slug": "04-configuration",
+    "body": "Settings live in config.json \u2014 copy config.example.json and edit it.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Exit codes",
+    "slug": "05-exit-codes",
+    "body": "0 clean run, 1 bad input, 2 missing dependency, 3 partial failure.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 6,
+    "title": "Option --input",
+    "slug": "06-option-input",
+    "body": "--input controls input; the default is in --help.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 7,
+    "title": "Option --output",
+    "slug": "07-option-output",
+    "body": "--output controls output; the default is in --help.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 8,
+    "title": "Option --format",
+    "slug": "08-option-format",
+    "body": "--format controls format; the default is in --help.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 9,
+    "title": "Option --verbose",
+    "slug": "09-option-verbose",
+    "body": "--verbose controls verbose; the default is in --help.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 10,
+    "title": "Option --dry-run",
+    "slug": "10-option-dry-run",
+    "body": "--dry-run controls dry run; the default is in --help.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 11,
+    "title": "Option --config",
+    "slug": "11-option-config",
+    "body": "--config controls config; the default is in --help.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 12,
+    "title": "Daily loop",
+    "slug": "12-daily-loop",
+    "body": "read input, transform, write output, log the run, exit 0.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 13,
+    "title": "Error path",
+    "slug": "13-error-path",
+    "body": "bad input stops the run before anything is written.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 14,
+    "title": "Batch mode",
+    "slug": "14-batch-mode",
+    "body": "point --input at a directory and every matching file is processed.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 15,
+    "title": "Verify a change",
+    "slug": "15-verify-a-change",
+    "body": "re-run with --dry-run and diff the planned output.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 16,
+    "title": "Cleanup",
+    "slug": "16-cleanup",
+    "body": "temporary files live under the run directory and are removed on exit.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 17,
+    "title": "Logging",
+    "slug": "17-logging",
+    "body": "one line per run in logs/run.log, rotated at 1 MB.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 18,
+    "title": "Integration",
+    "slug": "18-integration",
+    "body": "pipe zola-site into other tools with --format json.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 19,
+    "title": "Limits",
+    "slug": "19-limits",
+    "body": "single-threaded by design; large inputs stream instead of loading.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  },
+  {
+    "id": 20,
+    "title": "Recovery",
+    "slug": "20-recovery",
+    "body": "an interrupted run leaves a .state file; re-running resumes.",
+    "meta": {
+      "repo": "zola-site"
+    }
+  }
+]
